@@ -10,7 +10,7 @@ android {
         // each build on GitHub gets a higher version number, so a new APK installs over the old one
         def run = (System.getenv('GITHUB_RUN_NUMBER') ?: '1').toInteger()
         versionCode run
-        versionName "1.0.${run}"
+        versionName "2.0.${run}"
     }
     // Fixed signing key so every build is signed the same way and updates install in place.
     // It is deliberately not secret (this is a personal sideloaded app, not a Play Store app).
