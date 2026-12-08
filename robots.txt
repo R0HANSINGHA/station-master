@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://r0hansingha.github.io/station-master/sitemap.xml
