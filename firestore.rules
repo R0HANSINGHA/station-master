@@ -1,0 +1,16 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // each signed-in person can read, write and delete only their own record, and only the fields the app uses
+    match /users/{uid} {
+      allow get, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['v', 'at', 'rev', 'dev', 'gz', 'json'])
+        && (!('gz' in request.resource.data) || request.resource.data.gz.size() < 300000)
+        && (!('json' in request.resource.data) || request.resource.data.json.size() < 300000);
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

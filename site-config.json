@@ -1,0 +1,5 @@
+{
+  "_help": "Switches for the website and the Android app. Leave a value empty to keep that feature off. Edit this file on GitHub (pencil icon), then Commit changes. See SETUP.md.",
+  "firebase": { "apiKey": "", "projectId": "" },
+  "ads": { "client": "", "slots": { "home": "", "list": "", "result": "" } }
+}
