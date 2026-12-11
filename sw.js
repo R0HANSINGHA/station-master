@@ -1,7 +1,7 @@
 // Station Master Prep - offline cache. The app is one page, so it is cached whole and works with no network.
 // A new build changes this file, which makes the browser install the new worker, fill a new cache and take over;
 // the page notices (see app/a3g_update.js) and offers to switch.
-const CACHE = 'sm-24174bd992';
+const CACHE = 'sm-bcbe35b87f';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 // fetched straight from the network (cache: 'reload'), so a stale copy held by the host's own HTTP cache never ends up in the new cache
 const fresh = (c, a) => fetch(new Request(a, { cache: 'reload' })).then(res => { if (!res.ok) throw new Error(a + ' ' + res.status); return c.put(a, res); });
