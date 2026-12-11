@@ -1,5 +1,15 @@
 {
   "_help": "Switches for the website and the Android app. Leave a value empty to keep that feature off. Edit this file on GitHub (pencil icon), then Commit changes. See SETUP.md.",
-  "firebase": { "apiKey": "", "projectId": "" },
-  "ads": { "client": "", "slots": { "home": "", "list": "", "result": "" } }
+  "firebase": {
+    "apiKey": "AIzaSyBt7AxRsaVgBH9WrJuCeh7LaAGoiy5QKOo",
+    "projectId": "station-master-prep"
+  },
+  "ads": {
+    "client": "",
+    "slots": {
+      "home": "",
+      "list": "",
+      "result": ""
+    }
+  }
 }
