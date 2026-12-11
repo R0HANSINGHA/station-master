@@ -32,6 +32,12 @@ jobs:
         working-directory: android
         run: gradle --no-daemon bundlePlayRelease assemblePreviewRelease
 
+      - name: Show what is inside the preview app
+        run: |
+          AAPT2=$(ls $ANDROID_HOME/build-tools/*/aapt2 | sort -V | tail -1)
+          $AAPT2 dump badging android/app/build/outputs/apk/preview/release/app-preview-release.apk | grep -E "^package:|^sdkVersion|^targetSdkVersion|^uses-permission|^application-label:|AD_ID|APPLICATION_ID" || true
+          $AAPT2 dump xmltree --file AndroidManifest.xml android/app/build/outputs/apk/preview/release/app-preview-release.apk | grep -E "APPLICATION_ID|enableOnBackInvokedCallback" -A2 || true
+
       - name: Say which ads this build uses
         run: |
           if grep -Eq '^admob\.appId=ca-app-pub-[0-9]{16}~[0-9]{10}' android/ads.properties && grep -Eq '^admob\.bannerUnit=ca-app-pub-[0-9]{16}/[0-9]{10}' android/ads.properties; then

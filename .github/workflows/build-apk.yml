@@ -29,6 +29,11 @@ jobs:
         working-directory: android
         run: gradle --no-daemon assembleSideloadRelease
 
+      - name: Show what is inside the APK
+        run: |
+          AAPT2=$(ls $ANDROID_HOME/build-tools/*/aapt2 | sort -V | tail -1)
+          $AAPT2 dump badging android/app/build/outputs/apk/sideload/release/app-sideload-release.apk | grep -E "^package:|^sdkVersion|^targetSdkVersion|^uses-permission|^application-label:" || true
+
       - name: Publish the APK as a release
         env:
           GH_TOKEN: ${{ github.token }}
