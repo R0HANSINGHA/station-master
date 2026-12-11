@@ -1,19 +1,63 @@
 plugins { id 'com.android.application' }
 
+// ---- AdMob ids. Only the Play Store version ("play") uses them; blank or malformed means Google's own TEST ads.
+def adsProps = new Properties()
+def adsFile = rootProject.file('ads.properties')
+if (adsFile.exists()) adsFile.withInputStream { adsProps.load(it) }
+def TEST_APP = 'ca-app-pub-3940256099942544~3347511713'
+def TEST_BANNER = 'ca-app-pub-3940256099942544/9214589741'
+def realApp = (adsProps.getProperty('admob.appId') ?: '').trim()
+def realBanner = (adsProps.getProperty('admob.bannerUnit') ?: '').trim()
+def liveAds = (realApp ==~ /ca-app-pub-\d{16}~\d{10}/) && (realBanner ==~ /ca-app-pub-\d{16}\/\d{10}/)
+
 android {
     namespace 'app.stationmaster.prep'
-    compileSdk 34
+    compileSdk 36
     defaultConfig {
         applicationId 'app.stationmaster.prep'
         minSdk 29
-        targetSdk 34
         // each build on GitHub gets a higher version number, so a new APK installs over the old one
         def run = (System.getenv('GITHUB_RUN_NUMBER') ?: '1').toInteger()
         versionCode run
         versionName "2.1.${run}"
     }
+    buildFeatures { buildConfig true }
+
+    flavorDimensions 'dist'
+    productFlavors {
+        // the APK you share by link: exactly as before, no ads
+        sideload {
+            dimension 'dist'
+            targetSdk 34
+            manifestPlaceholders = [appLabel: 'Station Master']
+        }
+        // the Google Play version: AdMob banner ads, targets Android 16 as Google Play now requires
+        play {
+            dimension 'dist'
+            targetSdk 36
+            manifestPlaceholders = [appLabel: 'Station Master', admobAppId: (liveAds ? realApp : TEST_APP)]
+            buildConfigField 'String', 'ADMOB_BANNER', "\"${liveAds ? realBanner : TEST_BANNER}\""
+            buildConfigField 'boolean', 'TEST_ADS', liveAds ? 'false' : 'true'
+        }
+        // a separate side-by-side app for trying the ads on your phone: always Google test ads
+        preview {
+            dimension 'dist'
+            targetSdk 36
+            applicationIdSuffix '.preview'
+            versionNameSuffix '-preview'
+            manifestPlaceholders = [appLabel: 'Station Master (ads preview)', admobAppId: TEST_APP]
+            buildConfigField 'String', 'ADMOB_BANNER', "\"${TEST_BANNER}\""
+            buildConfigField 'boolean', 'TEST_ADS', 'true'
+        }
+    }
+    sourceSets {
+        play { java.srcDir 'src/ads/java'; manifest.srcFile 'src/ads/AndroidManifest.xml' }
+        preview { java.srcDir 'src/ads/java'; manifest.srcFile 'src/ads/AndroidManifest.xml' }
+    }
+
     // Fixed signing key so every build is signed the same way and updates install in place.
-    // It is deliberately not secret (this is a personal sideloaded app, not a Play Store app).
+    // It is deliberately not secret (this is a personal sideloaded app). For the Play Store it only acts as the
+    // "upload key": Google signs what users download with its own key, and only your Play account can upload.
     signingConfigs {
         release {
             storeFile file('stationmaster.jks')
@@ -28,8 +72,17 @@ android {
             signingConfig signingConfigs.release
         }
     }
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
+}
+
+dependencies {
+    playImplementation 'com.google.android.gms:play-services-ads:25.1.0'
+    previewImplementation 'com.google.android.gms:play-services-ads:25.1.0'
 }

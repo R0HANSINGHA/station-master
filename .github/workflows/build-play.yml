@@ -1,0 +1,53 @@
+name: Build Google Play version
+
+# Builds the Google Play version (AdMob banner ads, targets Android 16) as an .aab file for Play Console,
+# plus a side-by-side "ads preview" app so you can see the ads on your phone first.
+# Real AdMob ids go in android/ads.properties; until then Google's test ads are used.
+
+on:
+  push:
+    branches: [main]
+    paths: ['android/**', '.github/workflows/build-play.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+
+      - name: Build the Play bundle and the ads preview app
+        working-directory: android
+        run: gradle --no-daemon bundlePlayRelease assemblePreviewRelease
+
+      - name: Say which ads this build uses
+        run: |
+          if grep -Eq '^admob\.appId=ca-app-pub-[0-9]{16}~[0-9]{10}' android/ads.properties && grep -Eq '^admob\.bannerUnit=ca-app-pub-[0-9]{16}/[0-9]{10}' android/ads.properties; then
+            echo "This Play bundle uses your REAL AdMob ids."
+          else
+            echo "This Play bundle uses Google TEST ads. Fill in android/ads.properties before publishing."
+          fi
+
+      - name: Publish the files as a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/bundle/playRelease/app-play-release.aab station-master-play.aab
+          cp android/app/build/outputs/apk/preview/release/app-preview-release.apk station-master-ads-preview.apk
+          gh release delete play --yes --cleanup-tag || true
+          gh release create play station-master-play.aab station-master-ads-preview.apk \
+            --title "Station Master Prep - Google Play files" \
+            --notes "station-master-play.aab is for Play Console. station-master-ads-preview.apk is a separate test app that shows Google test ads." \
+            --prerelease
