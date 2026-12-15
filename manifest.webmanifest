@@ -12,8 +12,8 @@
   "categories": [
     "education"
   ],
-  "background_color": "#ffffff",
-  "theme_color": "#0095f6",
+  "background_color": "#fff4fb",
+  "theme_color": "#ff6fb5",
   "icons": [
     {
       "src": "icons/icon-192.png",
