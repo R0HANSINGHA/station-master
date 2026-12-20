@@ -13,6 +13,9 @@ const SOURCES = [
   { kind: 'rail', url: gn('"Ministry of Railways" when:7d'), days: 7, must: /\b(rail|railways?|trains?|vande|station)\b/i }
 ];
 const BLOCK = /\b(horoscope|cricket score|betting|casino|sex|murder|suicide|killed|dead body|rape)\b/i;
+// "RRB" also means Regional Rural Banks (IBPS exams); railway sports teams are not exam news either
+const NOT_RAILWAY_EXAM = /\b(IBPS|regional rural|gramin|banks?|bankers|SBI|NABARD|RBI)\b/i;
+const SPORTS = /\b(basketball|basektball|hockey|kabaddi|football|volleyball|athletics|wrestling|boxing|c'ships|championships?|tournament|league)\b/i;
 
 const ent = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&amp;/g, '&').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const tag = (x, t) => { const m = x.match(new RegExp('<' + t + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + t + '>', 'i')); return m ? ent(m[1]) : ''; };
@@ -30,6 +33,8 @@ export function parseRss(xml, src, now = new Date()) {
     if (!title || !/^https:\/\//.test(link) || isNaN(pub)) continue;
     if (pub > new Date(now.getTime() + 36e5) || now - pub > src.days * 864e5) continue;
     if (!src.must.test(title) || BLOCK.test(title)) continue;
+    if (src.kind === 'exam' && NOT_RAILWAY_EXAM.test(title)) continue;
+    if (SPORTS.test(title)) continue;
     let official = false; try { official = /(^|\.)(gov|nic)\.in$/.test(new URL(srcUrl || link).hostname); } catch (e) { }
     out.push({ kind: src.kind, date: istDate(pub), t: pub.getTime(), title: title.slice(0, 220), source: (source || 'News').slice(0, 60), url: link.slice(0, 600), official });
   }
