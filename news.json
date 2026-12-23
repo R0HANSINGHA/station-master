@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T19:19:23.757Z",
+ "updated": "2026-12-23T00:29:45.610Z",
  "note": "Headlines collected automatically. Verify on the official RRB website before acting.",
  "exam": [
   {
    "kind": "exam",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "title": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF",
    "source": "Career Power",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wSzhiUTlKM0ZWQTVVM0dqWTBzeFktZEdFbjExSlB2NkFLYTE0SGlZajhTa19TT3pfNWNHcmRaS2NxRVJvR2J5Y0JQLWthS2pxQnlTSk5IUEJNcDAxTDY0RVZRN3E4czVjQlhwWk9IWjJMTHRVZkJNdXVXOA?oc=5",
@@ -40,14 +40,6 @@
    "title": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location",
    "source": "Adda247",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUNrTWN5UkprRWtBb2VsTlE3UWlNeEJKMEkteVI3WjZpTEtVQ0VQcng4V1VQMGI3U29hVlpCWHZHb3VrMDI5bnE3VFNObjZzS25rMkI2V1hDSVprQml5SWN3NW5qSVBnOUdkWk04ZW9FZEZRQi1WajJwODhUdmUycG1iemQ0YnppWTNvZg?oc=5",
-   "official": false
-  },
-  {
-   "kind": "exam",
-   "date": "2026-12-22",
-   "title": "RRB NTPC Graduate Question Paper 2026 (CEN 06/2026), CBT 1 Memory Based Paper PDF from 23 December",
-   "source": "Career Power",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9POVRTajg3WnczVHJZV1VodHp5cjJYU2p3UnJDVnE5NHl6ZUNCNUNJR016cENlWW9JVnQzSjM0RHhHRlNmdk96UFdob0VPSVlfWkJUeU1mbXQ2LUZGdkRhYXRIRDl4LUFXME81Wg?oc=5",
    "official": false
   },
   {
@@ -141,6 +133,14 @@
   {
    "kind": "exam",
    "date": "2026-12-21",
+   "title": "RRB NTPC Graduate Question Paper 2026 (CEN 06/2026), CBT 1 Memory Based Paper PDF from 23 December",
+   "source": "Career Power",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9POVRTajg3WnczVHJZV1VodHp5cjJYU2p3UnJDVnE5NHl6ZUNCNUNJR016cENlWW9JVnQzSjM0RHhHRlNmdk96UFdob0VPSVlfWkJUeU1mbXQ2LUZGdkRhYXRIRDl4LUFXME81Wg?oc=5",
+   "official": false
+  },
+  {
+   "kind": "exam",
+   "date": "2026-12-21",
    "title": "RRB NTPC Graduate CBT 1 Admit Card 2026 Out, Download Hall Ticket",
    "source": "PW",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdW1PWUdzbnp6cEk0NklwWGF0a0pEZE5laDdkOEFueEdBc251SUpSUFhSVVFCS2VxeTMyOUgzLTBRT3BEd0ZYallqeGs2aktWVFpiR2lDWC11Vmh4bzdIc0F1Y21yMl9jNjFVakV0SUZJUjVBdGpXTmJJLXRxaERQbUFDQQ?oc=5",
@@ -207,26 +207,42 @@
   {
    "kind": "rail",
    "date": "2026-12-23",
-   "title": "Railways Failed To Use Passenger Data For Ticket Machines: Parliament Panel",
-   "source": "NDTV",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS25CV2VhalNZZ2lxd1d6eWlHdWgxQVNKZ3hueUFJSV9IQ3pLdjUwUXRWT2JHRzRQMFFSTmVKeEFtd2RvTDRiSFhFZnA0TEF3MmhRVVpvMmVpTnJoX1pjeUlKamxjM1NtSjRLeW0tT0dqS1FzUlhTVXlmWWJua0tPMlloSVZ5UGRSSmFqcWNfUmpEci1taUVuUXJ3M0Ywbzg0RXJldV9Cd1BxSGZnQzNqalhjTnJRY0xzWmN6RGZDU3RwMTUwZVZiTmEzdXbSAdQBQVVfeXFMTXRKZmtmR1oxUVdpR1h0Qk93aFBrQjlKLVo2Q09QYkc1a1VfQUxlRjlmd0NIRGc3WGtDV0FaNzlMeHRtVUJ6eTJJZUV3aWdtMGZRNHZvajQwOTdna2Y2RFNLVmQwQUJFTU5OOFRWTy1fNW5McTVQSUFxN2ZpQ3F6V2NQbTF3a0ZLajdhOWVnSHZoSmN2Yy03emZtemIzb2ZtYU1udEpxOUg4OEFBYndDeVNaSHR6dE5KZmFiSU05NVBLLURhUGtVTUNwTnppcEJVMG9",
-   "official": false
-  },
-  {
-   "kind": "rail",
-   "date": "2026-12-22",
-   "title": "Indian Railways May Scrap RAC Ticket System: What Could Change",
-   "source": "LiveChennai",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HS2NEVDN4cllmLTc5VXJDeHRWaWw4LWhlOHZ0Q3AzVm03VVJrSUpHdnpXckZTQ21QRlJwbXlKRHNQVnd5bHBndEdpSFlaREVhVkdUeHJJSFhxeVk0eTAwc0VYaWlVUlhMblNKOEhYUU01UQ?oc=5",
-   "official": false
-  },
-  {
-   "kind": "rail",
-   "date": "2026-12-22",
    "title": "Indian Railways Plans Night-Time Restrictions on Train Charging Points for Safety",
    "source": "LiveChennai",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HRnZHaXFKbV8ya2FhTFRsR29jNHZJRFJLYUtuMXllOFNIaGV4bGFQOHZNYW5vSEE5Y2ZzR3FzSVdNTGRuUkJfTEhURTJ2cU5LazVlZ0RhcklVR2M1em56bzJ6SFkxMGFVTFlfZzM0N2Jadm1NOGUwLV9R?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ieDk4TmFQZVVTZ3ZIc3lxVDFONVQ2RUhCVVhoR3BKQm8xX1Iwd216aE9BajlzejBENk1scjk4ZFVOSzh0RjdJZ3JFTzFvMk5BUG4zSElDOFF3XzI0eHFJeXI2aWxYV2NURGlWekV0RDZPTG9pTjNfRDJrNA?oc=5",
    "official": false
+  },
+  {
+   "kind": "rail",
+   "date": "2026-12-23",
+   "title": "Indian Railways May Scrap RAC Ticket System: What Could Change",
+   "source": "LiveChennai",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XV1hSVXNZWDNndTZNTzltUFc1MVE4dDdSSU5Hd1BnUUxydGFieXZKZktKdE9QTWZ3OWNMM3dLejUxQTZCSTUtdFZ5dEo2ZHZKMnRTTUYzSzdhSHdLVTdDN2h2SWg0eHhYUVMzdWdVLXBiUQ?oc=5",
+   "official": false
+  },
+  {
+   "kind": "rail",
+   "date": "2026-12-22",
+   "title": "Vande Bharat Trains: IRCTC Restores Option to Skip Meals and Avoid Food Charges",
+   "source": "LiveChennai",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uWjVxOVRmdWdkb3NQU0R3MTR1TWREcklBYy1HcmVLbVpfcENDeWFkdXp1bnBqMW5rM2tidDZTZllWTWZJS1l1Q0VuelZHTmtFZFZiTzltZUsySVJILTZGTnpqb3B6Wjc2MGRnTXh2SzY?oc=5",
+   "official": false
+  },
+  {
+   "kind": "rail",
+   "date": "2026-12-22",
+   "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
+   "source": "Careers360",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNEpoeDhTWlRVYUQ0aW9EcXBZTXJZWHRIN2o1cDNxaUhBVVg2VHFkX2VQQmpTUW9JV3FQc3NNcUNMLVd3eURYYWNyZ3BmVHJndTdraVFwd203THJYQjNIeWdWa0d5cEdTdkJZaEpVaVFjZTdpSk9IcWp4WVN3dWlNQk9FVEt4dGh6TXk3aG55UTBmWXYwdUJDeGlMODQ5dzJlZm1UX1Y2UmtEWi1Wc21obnB2ZlY0YjVYd0lxX21sYmlfY1JEOGlJSGcycw?oc=5",
+   "official": false
+  },
+  {
+   "kind": "rail",
+   "date": "2026-12-22",
+   "title": "Shifting of Trains to the Upgraded Passenger Reservation System to Begin in August",
+   "source": "Press Information Bureau",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFczBMLURiME5NREluMkhYLUNYOHozOUROQ1hicW81NHpxbmlBMlhVU2JpcFFtNExYYWNBSkJhdXlQVHNtNU5KbzN1VXUxUmxpZ0x4N2F3clVSV3Q0Nl94UFFTaTVkcU1xeTFYX0xvdmlsMXh0OVQ4WTk5VQ?oc=5",
+   "official": true
   },
   {
    "kind": "rail",
@@ -255,6 +271,14 @@
   {
    "kind": "rail",
    "date": "2026-12-22",
+   "title": "Railways Failed To Use Passenger Data For Ticket Machines: Parliament Panel",
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS25CV2VhalNZZ2lxd1d6eWlHdWgxQVNKZ3hueUFJSV9IQ3pLdjUwUXRWT2JHRzRQMFFSTmVKeEFtd2RvTDRiSFhFZnA0TEF3MmhRVVpvMmVpTnJoX1pjeUlKamxjM1NtSjRLeW0tT0dqS1FzUlhTVXlmWWJua0tPMlloSVZ5UGRSSmFqcWNfUmpEci1taUVuUXJ3M0Ywbzg0RXJldV9Cd1BxSGZnQzNqalhjTnJRY0xzWmN6RGZDU3RwMTUwZVZiTmEzdXbSAdQBQVVfeXFMTXRKZmtmR1oxUVdpR1h0Qk93aFBrQjlKLVo2Q09QYkc1a1VfQUxlRjlmd0NIRGc3WGtDV0FaNzlMeHRtVUJ6eTJJZUV3aWdtMGZRNHZvajQwOTdna2Y2RFNLVmQwQUJFTU5OOFRWTy1fNW5McTVQSUFxN2ZpQ3F6V2NQbTF3a0ZLajdhOWVnSHZoSmN2Yy03emZtemIzb2ZtYU1udEpxOUg4OEFBYndDeVNaSHR6dE5KZmFiSU05NVBLLURhUGtVTUNwTnppcEJVMG9",
+   "official": false
+  },
+  {
+   "kind": "rail",
+   "date": "2026-12-22",
    "title": "Billions in losses, billions in assistance: What the latest Pakistan Railways figures reveal",
    "source": "thecurrent.pk",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTJjYVJBNkVOOWZQUUgyTnRnM3lfTUNuLTlWRkE1b3hzMmVFVjZtUXZuMWpqaEZFYk96RHZqbDNoWDMya0xWZlpWZjQycjZqVk5XeDlWcHcxRG1EUjF2VnZzeWZrMnpBemRxYXBhTHlGaUZORW5uTlpPNkZiZVZZVnhMQVRGRGdqNUNGVFhXdk1PeUZFWndJdXZRX0RrSFgydW9tNzlMQWh1bXN1c3lsUmFDbw?oc=5",
@@ -264,8 +288,8 @@
    "kind": "rail",
    "date": "2026-12-22",
    "title": "How Many Waiting List Tickets Get Confirmed? How Indian Railways Clears Its Waitlist",
-   "source": "AOL.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjAxS2NqNDlJY3k5djJTZHF6cnUzOTNFa29iVDl3ZkNtMmpHR3loZTRiVFRzVG1yMUFrLTAyM2R1SlprVEpRUXJWc1RQQzZRVVF3T3lBOTNLcUdXaHhwTC1JUnIyci0xcW55aDBueWJ0eEpsUkJXNVNFSXY0YjBhMUxUVEE5OFgt?oc=5",
+   "source": "AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1QyTnZaWkQwRFN2SlNJZFd6WmJTd1dkZkNEYnFMUFBXcEdhRGtoLTBlbTRRYU9vRHpRWnhmR21zOGYzQS1vaS1haUxZNjRTUjlMN3NTUk9WRFZsalhqdGYwZDd5Z3FoVWJqMGtXelh5RkgxRFlucDFSQlVYT3RBX1RtM0pTQQ?oc=5",
    "official": false
   },
   {
@@ -338,30 +362,6 @@
    "title": "Railways on track for a record 23.2 lakh cr capex",
    "source": "Magzter",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZkpxeHJva2FYLXVUcXJwdDBwR0JsaWMwOW81aE9uZXZqWHQ4MDVDaVdDdFZwUHFCLWg0UjBKUFp4NkhiNUtNSUtxeGFUVU5FMm5uQmx2d2VHRC1jdGtDNmpKanZfSlB2TWMyLWNrLTd2azVCN25DdVlHNU1jeS1Ib3djYTZubVJkMWhJaUhYVkJZemtzOGZUY25sVGZqMUp5VHNqZWxjOFliZw?oc=5",
-   "official": false
-  },
-  {
-   "kind": "rail",
-   "date": "2026-12-22",
-   "title": "Vande Bharat sleeper trains get a fresh look as Indo-Russian joint venture Kinet shares final production",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPbUJ4bUN6QkZlLWdFbVZ5dGdIbFZCbjVNSkI0Vm0yUzgyTnhjalc2Ni1qbTFPZ0duVThGZklFc3RsNDJUNnRxV0VZeXJYVG1CMmRTbFY1Mi16WjhLRW5JSUsxLVE5VUVzSVA0V0d3ZkplbjRpMy1GanhqZy1iVG8ycWxPV01PR0VjQVY5aG5OWDNBdXRvZFZXM1VlbEYtM3E5MTEwV2wxSUFISkZxV2pqSi1zR2dmT3plSkdNTTFvOG40WWg5UHItTGVNNFFkZWpXYWE2Rk1SZWYxOWo4TGVQVHptWDF6TzlCUEF1UHVDUVFRcnRsNTdDLUZoX1ZDaUwyWVVUYkFGR21hdGdvVzN5OFlOR2JBZ1AwSGdPaWNMMnc2TnVnNUdiQWRLSnNnWEpqakpsS2wwbDViMVBFTUw4WUJjdEJxb2M5RUVoY1dQcXBKVFZTZ3piaUt2WEx1OXMtVUZ3dEwwRjBDcHVveV9naVo2WlpSNzdSdjdWYmNNb0dzVVppMklMSjFrTTJZZFg4MTk4ZThjV0VWSUdoSm9USWR",
-   "official": false
-  },
-  {
-   "kind": "rail",
-   "date": "2026-12-22",
-   "title": "Big relief for railway employees: General, OBC and EWS staff can now exchange job postings; Check rules",
-   "source": "India.com",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQnBwLTBBd016c1JoSllHTVBKbVdqNEV6MlFPTHd4ZmVXSmJrLVM4UWtiMjRlclRGS3gzcnhUaFpXNDJ4ZV9fRkUwbmxVak9UUWpTR1J4ZnZtLTJtbGtLOS1LWGFFN1FNZFJFRVkzM1Q0R3ZaZDkzdGlEZnFQT2FMZXNxTER1TWlaSDU5WU9TdjYxcmgzbXlfRGRKaDN0dERPcTBMOWhQMURLZENTWW9wMGxOZjdiQlNhcURmWGRndXh6Q1Ntem9tczVud19mMjZwcnZwWU8xYlR4NlhONDhySXQydDB3QUw2VlZiZUs2VHlLU0JzLVZ6QmNB0gH_AUFVX3lxTE96cy12bFF6ZHRtQ1RqRGxKT1lvZlpTQVE2YjlGNWlqSDdYOE8wRHowNkhSbDhSQXdFcmJMdG9Rd0E5cmltUnEtVi1GcXQ2UUhsRFhxT2taWk14cG5PRmFIdW1UNmtxa3lYMGdwaHQ4X0s2bnFGMmJYX3dMM3NPZXM0VWxpR0pMQU02bkpkM2d4d1h2ek1sZ1lJOEM2dUVHUWZnc0w",
-   "official": false
-  },
-  {
-   "kind": "rail",
-   "date": "2026-12-22",
-   "title": "Indian Railways to Introduce Third Jammu Tawi-Srinagar Vande Bharat",
-   "source": "Construction World",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQS0JHTnhkSUFRWlZFMlVNeDFoUnFrR0pHWlo5Q09sd0NWMjczT1dhRktxek4wNTJzWFVDU3I1ckE2NlZsU1ZsRWFzMThsSGdTWnJPTm9vcXZGR3F6N2Y2M0JMaC13YWRsQnYteDA2emRJME5SemhaRGJsYXFBb0lGVl9WZTduWDBkTXN6cTNPa1NtN0lrMUJzNmV3czZGRHdfdUlxQ1JJZHlDOXNiUENZNUxwRmktRnZzTFR0RUR6LUpGeGVYdGJXZDNoeGt0bHkySXo4a01TRnQ0aVczSTdWSGszNUthMkFYOGNSakRDRG80cDlqNjF2MERZMzJ4eWd5?oc=5",
    "official": false
   }
  ]
